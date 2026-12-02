@@ -18,7 +18,7 @@ mapping = json.loads(re.search(r"const GAME_ICONS = (\{[^\n]+\});", html)[1])
 catalog = json.loads(re.search(r"const CATALOG = (\[[^\n]+\]);", html)[1])
 repos = {"tracker": "drarvindc/hayday-tracker", "trading": "03Kushagra/hayday-trading"}
 wiki_aliases = {"tnt": ["TNT Barrel.png", "TNT.png"], "map-piece": ["Map Piece.png", "Map.png"],
-                "mussel-meat": ["Mussel Meat.png", "Mussel.png", "Mussels.png"], "chicken-pho": ["Chicken Pho.png", "Noodle Soup.png"]}
+                "mussel-meat": ["Mussel Meat.png", "Mussel.png", "Mussels.png"], "chicken-pho": ["Chicken Pho.png"]}
 def urls(item):
     key = item["id"]
     if key in mapping:
